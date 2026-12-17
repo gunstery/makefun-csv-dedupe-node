@@ -5,4 +5,4 @@ Entry for make.fun bounty: Fastest CSV Dedupe Sprint in Node
 ![rank](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96/gunstery/makefun-csv-dedupe-node/rank.svg)
 ![reward](https://make.fun/badge/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96/gunstery/makefun-csv-dedupe-node/reward.svg)
 
-Bounty: https://make.fun/bounty/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96
+Bounty: [make.fun bounty](https://make.fun/bounty/u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96)
