@@ -5,7 +5,8 @@
 # against the brief before writing: header once unchanged, exact
 # duplicate data rows removed keeping first occurrence and order, rows
 # compared as whole lines, single trailing empty line ignored, every
-# output line ends in a newline. One pass, one Set, no dependencies.
+# output line ends in a newline. One pass, one Set, no dependencies,
+# nothing beyond what the task needs.
 import os
 import subprocess
 import tempfile
