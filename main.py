@@ -1,12 +1,12 @@
 # Fastest CSV Dedupe Sprint in Node
 # Entry for make.fun bounty u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96
 # The judged deliverable is the Node program below, written verbatim to
-# /output/entry.txt (gate: 1-1000 characters). It is also tested here
-# against the brief before writing: header once unchanged, exact
-# duplicate data rows removed keeping first occurrence and order, rows
-# compared as whole lines, single trailing empty line ignored, every
-# output line ends in a newline. One pass, one Set, no dependencies,
-# nothing beyond what the task needs.
+# /output/entry.txt (gate: 1-1000 characters), self-tested under node
+# before writing: header once unchanged, exact duplicate data rows
+# removed keeping first occurrence and order, rows compared as whole
+# lines, single trailing empty line ignored, every output line ends
+# in a newline. One pass, one Set, no dependencies, nothing beyond
+# what the task needs.
 import os
 import subprocess
 import tempfile
