@@ -7,6 +7,8 @@
 # lines, single trailing empty line ignored, every output line ends
 # in a newline. One pass, one Set, no dependencies, nothing beyond
 # what the task needs.
+# A duplicate row walks in twice and leaves exactly once.
+# First sighting keeps its seat; every echo gets shown the door.
 import os
 import subprocess
 import tempfile
